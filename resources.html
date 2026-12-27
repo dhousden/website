@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physics teaching resources: David Housden</title>
+<meta name="description" content="A hand-picked collection of physics simulations, apps, videos, problems and New Zealand resources for secondary teachers and students, sorted by topic.">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="name" href="index.html">David Housden</a>
+  <nav aria-label="Main">
+    <a href="curriculum.html">Curriculum</a>
+    <a href="resources.html" aria-current="page">Resources</a>
+    <a href="education.html">Physics education</a>
+    <a href="blog.html">Blog</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="light">
+  <h1>What I use to teach physics</h1>
+  <p class="big">These are the simulations, apps, videos and problems I use or recommend. Start with a topic, or search the full collection.</p>
+  <div class="jump"><a style="--c:var(--blue)" href="#waves">Waves and light</a><a style="--c:var(--green)" href="#mechanics">Mechanics</a><a style="--c:var(--yellow)" href="#electricity">Electricity and magnetism</a><a style="--c:var(--red)" href="#modern">Atoms, nuclei and photons</a><a href="#phone">Phone experiments</a><a href="#all">Full collection</a></div>
+  <noscript><p>The lists on this page need JavaScript. Without it, try <a href="https://sites.google.com/view/physicsrealm/home">Physics Realm</a> or the <a href="https://resource-bank.nzip.org.nz/">NZIP Resource Bank</a>.</p></noscript>
+</section>
+
+<section class="light band" id="curriculum">
+  <h2>Physics: now, next and plan</h2>
+  <p class="big">My guide to the new physics curriculum for Years 11 to 13. See what stays, changes, arrives or goes, topic by topic, then plan a Year 12 or 13 programme.</p>
+  <div class="acts"><a class="go" href="https://claude.ai/artifact/UDdbv61tWQtHSsBh2QEXZk">Open the curriculum guide</a><a href="curriculum.html">How it has improved</a></div>
+</section>
+
+<section id="topics">
+  <h2>Best picks by topic</h2>
+  <div id="topicList"></div>
+</section>
+
+<section class="head light" id="phone">
+  <h2>Your phone is a physics lab</h2>
+  <p class="big">Three quick experiments with <a href="https://phyphox.org/">phyphox</a>. Each needs only the free app and things you already have.</p>
+</section>
+<ul class="blocks">
+  <li style="--c:var(--blue)"><div><svg viewBox="0 0 240 84" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M4 42H44l2-34 4 66 4-54 4 38 4-24 4 14 3-6H160l2-28 4 54 4-44 4 32 4-20 4 10 3-4H236"/></svg><b>Time a falling ball by ear</b>Use the acoustic stopwatch. One sharp sound releases the ball and its landing makes the second. From the time and height, find g.</div></li>
+  <li style="--c:var(--green)"><div><svg viewBox="0 0 240 84" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M4 78H46C96 78 124 8 174 8H236"/></svg><b>Ride a lift</b>The elevator experiment uses the pressure sensor to plot height and speed. Ask students to sketch the graphs first, then compare. Check that your phone has a barometer.</div></li>
+  <li style="--c:var(--yellow)"><div><svg viewBox="0 0 240 84" preserveAspectRatio="none" aria-hidden="true"><path vector-effect="non-scaling-stroke" d="M4 78Q120 78 236 6"/></svg><b>Spin it</b>Strap the phone into a salad spinner or onto a bike wheel. The centripetal acceleration experiment plots acceleration against angular velocity, then against its square.</div></li>
+</ul>
+
+<section class="light" id="all">
+  <h2>The full collection</h2>
+  <div class="find">
+    <label for="search">Search</label>
+    <input id="search" type="search" placeholder="Try sound, circuits or Scholarship" autocomplete="off">
+  </div>
+  <div id="groups" role="group" aria-label="Type of resource"></div>
+  <p id="count" aria-live="polite"></p>
+  <div id="list"></div>
+</section>
+
+</main>
+
+<footer style="background:var(--violet)">
+  <h2>Know a better one?</h2>
+  <p class="big">Links were last checked in December 2026. Sites do change, so preview anything before you use it with a class.</p>
+  <div class="acts"><a href="contact.html">Tell me about it</a><a href="education.html">Sites about physics education</a></div>
+</footer>
+
+<script src="collection.js"></script>
+<script src="resources.js"></script>
+<script src="topics.js"></script>
+</body>
+</html>

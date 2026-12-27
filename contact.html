@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Contact David Housden</title>
+<meta name="description" content="Send a message to David Housden about physics teaching, resources or the new curriculum.">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="name" href="index.html">David Housden</a>
+  <nav aria-label="Main">
+    <a href="curriculum.html">Curriculum</a>
+    <a href="resources.html">Resources</a>
+    <a href="education.html">Physics education</a>
+    <a href="blog.html">Blog</a>
+    <a href="about.html">About</a>
+    <a href="contact.html" aria-current="page">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="light write">
+  <h1>Get in touch</h1>
+  <p class="big">Have a question about teaching physics, a site I should know about, or a link that no longer works? Send me a message.</p>
+
+  <form id="contact" method="post">
+    <label for="name">Your name</label>
+    <input id="name" name="name" type="text" autocomplete="name" required>
+    <label for="email">Your email, so I can reply</label>
+    <input id="email" name="email" type="email" autocomplete="email" required>
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="7" required></textarea>
+    <!-- Hidden from people. Spam robots fill it in, and their messages are then ignored. -->
+    <input class="trap" name="_gotcha" type="text" tabindex="-1" autocomplete="off" aria-hidden="true">
+    <button type="submit">Send message</button>
+    <p id="result" role="status"></p>
+  </form>
+  <noscript><p>This form needs JavaScript to send your message.</p></noscript>
+</section>
+
+</main>
+
+<footer>
+  <h2>Teaching physics?</h2>
+  <div class="acts"><a href="resources.html">See what I use</a><a href="curriculum.html">The new curriculum</a></div>
+</footer>
+
+<script src="contact.js"></script>
+</body>
+</html>

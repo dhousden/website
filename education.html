@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Physics education: David Housden</title>
+<meta name="description" content="Ideas about how physics is taught and learned, with a pendulum wave and ripple tank to explore, and sites for research, journals and communities.">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="name" href="index.html">David Housden</a>
+  <nav aria-label="Main">
+    <a href="curriculum.html">Curriculum</a>
+    <a href="resources.html">Resources</a>
+    <a href="education.html" aria-current="page">Physics education</a>
+    <a href="blog.html">Blog</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="light play-top">
+  <canvas id="swing" role="img" aria-label="Fifteen pendulums of different lengths swinging in and out of step"></canvas>
+  <div class="words">
+    <h1>Physics education</h1>
+    <p class="big">What do you notice? Fifteen pendulums start together, then drift apart. Watch for a minute. Why do patterns appear, and why does the line come back?</p>
+  </div>
+  <div class="play">
+    <button type="button" data-to="0">Release together</button><button type="button" data-to="20">Three groups</button><button type="button" data-to="30">Two groups</button>
+    <label for="time">Time <input id="time" type="range" min="0" max="60" step=".05" value="0"><span id="clock">0 s</span></label>
+  </div>
+  <details>
+    <summary>What is going on?</summary>
+    <p>The longest pendulum makes 24 swings in a minute. The next makes 25, the next 26, and so on up to 38. After a minute every one has made a whole number of swings, so they line up again.</p>
+    <p>At 30 seconds, half of them have made a whole number of swings and the other half are half a swing behind, so you see two groups. Ask a class to predict what happens at 20 seconds, or at 15, before they look.</p>
+  </details>
+</section>
+
+<section class="idea" id="energy-question">
+  <h2>Where does the energy go when waves cancel?</h2>
+  <div>
+    <canvas id="tank" role="img" aria-label="Ripple tank: waves from two sources overlap and make an interference pattern"></canvas>
+    <canvas id="energy" role="img" aria-label="Graph of wave intensity along the bottom edge of the tank"></canvas>
+    <small>Intensity along the bottom edge of the tank. The dashed line is what the two waves would give if you simply added their energies.</small>
+    <div class="set">
+      <label for="wavelength">Wavelength <input id="wavelength" type="range" min="9" max="34" value="18"></label>
+      <label for="gap">Spacing <input id="gap" type="range" min="10" max="130" value="72"></label>
+      <button id="pause" type="button">Pause</button>
+    </div>
+    <small>You can also drag a source in the water.</small>
+  </div>
+  <div>
+    <p>There are lines in this ripple tank where the water hardly moves. A crest from one source always meets a trough from the other. Each wave carries energy, so it is fair to ask what happened to it.</p>
+    <p>None of it is lost. Where two equal waves arrive in step, the amplitude doubles, so the intensity is four times that of one wave alone. Two separate waves would only account for twice as much. The extra in the bright lines balances what is missing from the still ones.</p>
+    <p>Try this with a class: shorten the wavelength and count the still lines. Then put the wavelength back and move the sources apart. Ask why both changes do the same thing.</p>
+  </div>
+</section>
+
+<!-- SITES: copy or delete a whole <li>...</li> to change these. Keep a multiple of three so the rows fill. -->
+<section class="light head" id="sites">
+  <h2>Start with these</h2>
+  <p class="big">Research, journals and communities. For things to use in class, see my <a href="resources.html">teaching resources</a>.</p>
+</section>
+<ul class="blocks">
+  <li style="--c:var(--violet)"><a href="https://www.physport.org/"><b>PhysPort</b>Physics education research in a form teachers can use, including concept tests.</a></li>
+  <li style="--c:var(--indigo)"><a href="https://iopscience.iop.org/journal/0031-9120"><b>Physics Education</b>The journal for physics teachers, from IOP Publishing. I'm on the editorial board.</a></li>
+  <li style="--c:var(--blue)"><a href="https://journals.aps.org/prper/"><b>Physical Review PER</b>The American Physical Society's physics education research journal, free to read.</a></li>
+  <li style="--c:var(--teal)"><a href="https://nzip.org.nz/education/"><b>NZIP Education Section</b>The home of physics teachers in New Zealand.</a></li>
+  <li style="--c:var(--green)"><a href="https://ptnc.groups.io/"><b>PTNC forum</b>An active online community where more than 600 members discuss physics teaching.</a></li>
+  <li style="--c:var(--lime)"><a href="https://stuartphysics.co.uk/"><b>Stuart Physics</b>Stuart Farmer in Scotland on curriculum, professional learning and physics teaching.</a></li>
+  <li style="--c:var(--yellow)"><a href="https://www.modelinginstruction.org/"><b>Modeling Instruction</b>American teachers who build lessons around students making and testing models.</a></li>
+  <li style="--c:var(--orange)"><a href="https://www.aapt.org/ComPADRE/"><b>ComPADRE</b>A digital library of physics and astronomy education collections.</a></li>
+  <li style="--c:var(--red)"><a href="https://www.girep.org/"><b>GIREP</b>An international group for research on physics teaching and learning.</a></li>
+</ul>
+
+<section class="light" id="more">
+  <h2>Read, listen and join in</h2>
+  <div class="jump" id="groups-jump"></div>
+  <div id="list"></div>
+</section>
+
+</main>
+
+<footer>
+  <h2>Got an idea to share?</h2>
+  <p class="big">Tell me about a question that got your class arguing, or a site I should add.</p>
+  <div class="acts"><a href="contact.html">Send me a message</a></div>
+</footer>
+
+<script src="education.js"></script>
+<script src="pendulum.js"></script>
+<script src="tank.js"></script>
+</body>
+</html>

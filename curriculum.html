@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>The new physics curriculum: David Housden</title>
+<meta name="description" content="New Zealand's new senior physics curriculum: how it improved between May and October 2026, what's in it, what's undecided, and a guide to help you plan.">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <a class="name" href="index.html">David Housden</a>
+  <nav aria-label="Main">
+    <a href="curriculum.html" aria-current="page">Curriculum</a>
+    <a href="resources.html">Resources</a>
+    <a href="education.html">Physics education</a>
+    <a href="blog.html">Blog</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<section class="light">
+  <h1>The new physics curriculum</h1>
+  <p class="big">New Zealand has a new senior physics curriculum, released in October 2026. It is a real improvement on the draft we saw in May. Here is how it got better, what it asks of teachers, and what is still to be decided.</p>
+  <div class="acts"><a class="go" href="#guide">Plan with my curriculum guide</a></div>
+  <div class="jump"><a href="#progress">From May to October</a><a href="#now">What's in it now</a><a href="#dates">The dates</a><a href="#undecided">Still undecided</a></div>
+</section>
+
+<section class="past" id="progress">
+  <h2>Where it started: the May draft</h2>
+  <div class="cols2">
+    <p class="big">In May 2026 the Ministry of Education put a draft out for consultation. Ashton Bradley and I compared it with four respected courses overseas, to see how it measured up and to show our reasoning openly.</p>
+    <p class="big">We found about as much to teach as in the International Baccalaureate or the English A-level, but the least support for teaching it in depth. It had no thermal physics, which every other course required. <a href="https://doi.org/10.5281/zenodo.21757098">Read the August 2026 paper</a></p>
+  </div>
+</section>
+
+<section class="light paper" id="research">
+  <h2>Where it is now: much better support</h2>
+  <div id="chart">
+    <svg id="plot" role="group" aria-label="Chart of compulsory content load against support for depth. New Zealand rises from 3.5 in the May 2026 draft to 6 in October 2026."></svg>
+    <div id="tip" hidden></div>
+  </div>
+  <div>
+    <p class="score"><b>3.5</b><span>May draft</span><i aria-hidden="true"></i><b>6.0</b><span>October</span></p>
+    <p>We ran the same comparison again on the October curriculum. Its score for supporting depth rose from 3.5 to 6 out of 10. It has moved from last of the five to just ahead of the AQA A-level.</p>
+    <p>There is still a lot to teach. The compulsory content load is the same as it was in May, although what's in it has changed.</p>
+  </div>
+  <details style="grid-column:1/-1;margin:0">
+    <summary>See the scores and how they were made</summary>
+    <div class="scroll"><table>
+      <thead><tr><th scope="col">Course</th><th scope="col">Content load, out of 36</th><th scope="col">Support for depth, out of 10</th></tr></thead>
+      <tbody id="rows"></tbody>
+    </table></div>
+    <p style="margin-top:16px;max-width:70ch">Content load counts how many of 36 physics topics are compulsory, with half marks for partial coverage. Support for depth covers sequence, revisiting ideas, time, thinking, and practical work and assessment. For AQA, the load depends on the option a school chooses, so the chart shows the middle value and the range.</p>
+    <p style="max-width:70ch">New Zealand's October score includes the 120-hour course allocation and the 50% examination model, which are set out separately from the curriculum document. These are our structured judgements of documents, to the nearest half mark. They don't measure teaching or results, and the paper hasn't been peer reviewed.</p>
+  </details>
+</section>
+
+<section class="light changes">
+  <h2>What changed between May and October</h2>
+  <div class="rows">
+    <p class="cap"><b>What we found in May</b><b>What we have now</b></p>
+    <p><span>No thermal physics at all</span><b>A whole thermodynamics strand, across Years 12 and 13</b></p>
+    <p><span>Special relativity and cosmology were compulsory</span><b>Neither is a topic now</b></p>
+    <p><span>No teaching hours</span><b>A 120-hour course allocation</b></p>
+    <p><span>The national assessment system was unfinished</span><b>One examination worth 50%, with other assessments for the rest</b></p>
+    <p class="open"><span>No recommended teaching order</span><b>Still open: there is no set order, and no map of what depends on what</b></p>
+  </div>
+</section>
+
+<section id="now">
+  <h2>What's in it now</h2>
+  <p class="big">Twelve achievement standards become five strands, with scientific writing taught throughout. Everything is compulsory, so schools can no longer leave a standard out.</p>
+  <ul class="asks strands">
+    <li style="--c:var(--violet)"><b>Foundations of physics</b>Measurement, uncertainty, vectors and evaluating evidence.</li>
+    <li style="--c:var(--green)"><b>Mechanics</b>Motion, forces and energy in Year 12. Rotation, gravitation and orbits in Year 13.</li>
+    <li style="--c:var(--yellow)"><b>Electricity and magnetism</b>Electrostatics and DC circuits in Year 12. Induction, AC and capacitors in Year 13.</li>
+    <li style="--c:var(--blue)"><b>Waves, oscillations and particles</b>Optics and waves in Year 12. Oscillations, standing waves, quantum and nuclear in Year 13.</li>
+    <li style="--c:var(--red)"><b>Thermodynamics</b>Heat and the first law in Year 12. Entropy, kinetic theory and gases in Year 13.</li>
+  </ul>
+</section>
+<ul class="blocks">
+  <li style="--c:var(--green)"><div><em>44 of 64</em><b>Mostly familiar</b>That many topics are ones you already teach at the same level, including most of mechanics, waves, atomic and nuclear physics.</div></li>
+  <li style="--c:var(--yellow)"><div><em>New</em><b>Heat, and a fuller Year 12</b>All of thermodynamics, plus Coulomb's law, Millikan's experiment, electric potential and resistivity in Year 12.</div></li>
+  <li style="--c:var(--orange)"><div><em>Gone</em><b>AC circuit theory</b>Reactance, impedance, phasors and LCR circuits are out. Simple harmonic motion stays, but through graphs more than equations.</div></li>
+</ul>
+
+<section class="light" id="dates">
+  <h2>The dates that matter</h2>
+  <ol class="line">
+    <li style="--c:var(--violet)"><b>2027</b>Assessment criteria in Term 1. Grade descriptors and assessment guides in Term 4.</li>
+    <li style="--c:var(--blue)"><b>2028</b>Year 11 curriculum required. NCEA Level 1 ends and the Foundational Award begins.</li>
+    <li style="--c:var(--green)"><b>2029</b>Year 12 Physics required, with the first NZCE students.</li>
+    <li style="--c:var(--red)"><b>2030</b>Year 13 Physics required, with the first NZACE students.</li>
+  </ol>
+  <p class="big">The students who will take the first new Year 12 course were in Year 9 in 2026. Each student will get one grade for physics, from A+ to E, in place of credits for separate topics.</p>
+</section>
+
+<section id="undecided">
+  <h2>What's still undecided</h2>
+  <ul class="asks wide">
+    <li style="--c:var(--violet)"><b>The final document</b>The October version isn't gazetted yet. An official version will replace it, and the 2029 and 2030 start dates are proposed.</li>
+    <li style="--c:var(--blue)"><b>The assessments</b>We know half the grade won't be an exam. We don't know yet whether that work will be practical or written.</li>
+    <li style="--c:var(--teal)"><b>The final grade</b>How the exam and the other assessments combine into one grade is still being worked out.</li>
+    <li style="--c:var(--green)"><b>The teaching order</b>There is no required sequence, so schools will need to plan their own.</li>
+    <li style="--c:var(--yellow)"><b>The support document</b>A guide to programme design and investigations is mentioned, but it hasn't appeared and there's no date for it.</li>
+    <li style="--c:var(--red)"><b>University Entrance</b>NZQA's review is still in progress.</li>
+  </ul>
+  <p class="big" style="margin-top:36px">This is where things stood in November 2026.</p>
+</section>
+<section class="light band two" id="guide">
+  <div>
+    <h2>Physics: now, next and plan</h2>
+    <p class="big">My guide sets today's NCEA standards beside the October 2026 curriculum for Years 11 to 13. See what stays, changes, arrives or goes, topic by topic, then plan a Year 12 or 13 programme.</p>
+    <div class="acts"><a class="go" href="https://claude.ai/artifact/UDdbv61tWQtHSsBh2QEXZk">Open the curriculum guide</a></div>
+  </div>
+  <ul class="steps"><li><b>Now</b><span>Today's NCEA standards</span></li><li><b>Next</b><span>The October 2026 curriculum</span></li><li><b>Plan</b><span>Your Year 12 or 13 programme</span></li></ul>
+</section>
+
+</main>
+
+<footer>
+  <h2>Planning for the change?</h2>
+  <p class="big">I'd like to hear what you think of the new curriculum, and what would help you.</p>
+  <div class="acts"><a href="contact.html">Send me a message</a><a href="resources.html">Find teaching resources</a></div>
+</footer>
+
+<script src="curriculum.js"></script>
+</body>
+</html>

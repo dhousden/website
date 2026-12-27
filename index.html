@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en-NZ">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>David Housden: physics teaching</title>
+<meta name="description" content="I'm David Housden, a New Zealand physics teacher and author. These are the simulations, apps, videos and resources I use, and my guide to the new curriculum.">
+<meta name="theme-color" content="#0a0a0b">
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body class="home">
+
+<header>
+  <a class="name" href="index.html">David Housden</a>
+  <nav aria-label="Main">
+    <a href="curriculum.html">Curriculum</a>
+    <a href="resources.html">Resources</a>
+    <a href="education.html">Physics education</a>
+    <a href="blog.html">Blog</a>
+    <a href="about.html">About</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</header>
+
+<main>
+
+<canvas id="lines" role="img" aria-label="The visible spectrum of the chosen light source"></canvas>
+<div class="gas"><div id="gases" role="group" aria-label="Light source"></div><p id="about-gas" aria-live="polite"></p></div>
+
+<div class="say">
+  <h1>Welcome</h1>
+  <p>I'm David Housden. I've taught physics for many years, and this is where I keep the things I find most useful.</p>
+</div>
+
+<section class="light two" id="curriculum">
+  <div>
+    <h2>Physics: now, next and plan</h2>
+    <p class="big">New Zealand's senior physics curriculum is changing. My guide shows what stays, changes, arrives or goes for Years 11 to 13, topic by topic, and helps you plan a Year 12 or 13 programme.</p>
+    <div class="acts"><a class="go" href="https://claude.ai/artifact/UDdbv61tWQtHSsBh2QEXZk">Open the curriculum guide</a><a href="curriculum.html">How it has improved</a></div>
+  </div>
+  <ul class="steps"><li><b>Now</b><span>Today's NCEA standards</span></li><li><b>Next</b><span>The October 2026 curriculum</span></li><li><b>Plan</b><span>Your Year 12 or 13 programme</span></li></ul>
+</section>
+
+<!-- FAVOURITES: copy or delete a whole <li>...</li> to change these. The full list is in collection.js -->
+<section class="head" id="resources"><h2>Start with these</h2></section>
+<ul class="blocks">
+  <li style="--c:var(--violet)"><a href="https://sites.google.com/view/physicsrealm/home"><b>Physics Realm</b>Dave Thrasher's guide to animations, sites and videos, sorted by NCEA level and topic.</a></li>
+  <li style="--c:var(--indigo)"><a href="https://resource-bank.nzip.org.nz/"><b>NZ Physics Teachers' Resource Bank</b>NZIP's free demonstrations and experiments, with local contexts.</a></li>
+  <li style="--c:var(--blue)"><a href="https://phet.colorado.edu/en/simulations/filter?subjects=physics&amp;type=html"><b>PhET simulations</b>Research-based simulations that students can explore for themselves.</a></li>
+  <li style="--c:var(--teal)"><a href="https://www.drjonesphysics.com/apps"><b>Dr Jones Physics apps</b>Free simulations by topic, from circuits and waves to quantum physics and practical work.</a></li>
+  <li style="--c:var(--green)"><a href="https://phyphox.org/"><b>phyphox</b>A free app that turns a phone into a physics lab.</a></li>
+  <li style="--c:var(--lime)"><a href="https://isaacscience.org/"><b>Isaac Science</b>Free graded problems with hints, and excellent Scholarship preparation.</a></li>
+  <li style="--c:var(--yellow)"><a href="https://spark.iop.org/"><b>IOPSpark</b>Practicals, misconceptions and diagnostic questions from the Institute of Physics.</a></li>
+  <li style="--c:var(--orange)"><a href="https://sites.google.com/view/otdipiw/the-big-map-of-physics-in-wales"><b>The Big Map of Physics in Wales</b>Gary Williams' interactive map of over 500 physics places, people and stories. A joy to explore.</a></li>
+  <li style="--c:var(--red)"><a href="https://www.nobraintoosmall.co.nz/NCEA/phySch/phySch.htm"><b>Scholarship physics papers</b>Papers and schedules back to 2004, collected by No Brain Too Small.</a></li>
+</ul>
+
+<section id="topics">
+  <h2>Choose a topic</h2>
+  <div class="topics">
+    <a href="resources.html#waves"><canvas data-art="waves" aria-hidden="true"></canvas><h3>Waves and light</h3></a>
+    <a href="resources.html#mechanics"><canvas data-art="mechanics" aria-hidden="true"></canvas><h3>Mechanics</h3></a>
+    <a href="resources.html#electricity"><canvas data-art="electricity" aria-hidden="true"></canvas><h3>Electricity and magnetism</h3></a>
+    <a href="resources.html#modern"><canvas data-art="modern" aria-hidden="true"></canvas><h3>Atoms, nuclei and photons</h3></a>
+  </div>
+  <div class="acts"><a href="resources.html#all">See the full collection</a></div>
+</section>
+
+<section class="light notice">
+  <div><h2>What do you notice?</h2><p class="big">Fifteen pendulums, a puzzle about waves, and the sites I turn to for ideas about how physics is learned.</p></div>
+  <a class="go" href="education.html">Go to physics education</a>
+</section>
+
+</main>
+
+<footer>
+  <h2>More about me</h2>
+  <p class="big">I'm Assistant Principal at St Bernard's College and a textbook author, and I chair the Education Section of the New Zealand Institute of Physics.</p>
+  <div class="acts"><a href="about.html">My background and writing</a><a href="contact.html">Send me a message</a></div>
+</footer>
+
+<script src="spectrum.js"></script>
+<script src="topics.js"></script>
+</body>
+</html>
