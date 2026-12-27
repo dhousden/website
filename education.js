@@ -31,7 +31,7 @@ const EDUCATION = {
   'Who does physics': [
     ['Women in New Zealand physics', 'https://hdl.handle.net/10523/52761', 'The story behind the numbers. A 2026 paper I worked on with Jami Shepherd, Elke Pahl and others.'],
     ['Limit Less', 'https://www.iop.org/LimitLess', 'The Institute of Physics campaign to help more young people choose physics, whoever they are.'],
-    ['Mātauranga Māori and secondary science teaching', 'https://ojs.aut.ac.nz/teachers-work/article/view/359', 'Georgina Stewart reflects on Māori words and concepts in the NCEA science standards.']
+    ['Mātauranga Māori and secondary science teaching', 'https://hdl.handle.net/10292/17781', 'Georgina Stewart reflects on Māori words and concepts in the NCEA science standards.']
   ],
   'Teachers writing and talking': [
     ['Kiwiphysics', 'https://kiwiphysics.wordpress.com/', 'New Zealand physics teacher Matt McGovern on teaching forces, energy and projectiles, and on the topics that are hard to teach. Includes video lists for Levels 2 and 3.'],
